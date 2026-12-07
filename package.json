@@ -30,6 +30,6 @@
   "license": "MIT",
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
-    "puppeteer": "^25.19.0"
+    "puppeteer": "^26.0.0"
   }
 }
